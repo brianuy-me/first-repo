@@ -1,4 +1,3 @@
 #include "Warrior.h"
 
-
-MainFunction
+int MAINTFUNCTION() {}
