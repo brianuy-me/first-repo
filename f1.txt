@@ -1,2 +1,7 @@
 // function
-int func()
+int func();
+
+
+bool getName(std::string name) {
+    return name;
+}
